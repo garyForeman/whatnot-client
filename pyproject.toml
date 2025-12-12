@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A client for performing bulk downloads from the Whatnot API."
 dependencies = [
     "requests>=2.28.0",
-    "click>=8.0.0",
+    "pyinstaller>=6.0.0",
 ]
 
 [build-system]
